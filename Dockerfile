@@ -1,5 +1,7 @@
 FROM ubuntu:24.04
 
+COPY ca-certificates /usr/local/share/ca-certificates 
+
 RUN apt-get update 
 
 RUN apt-get install -y locales
