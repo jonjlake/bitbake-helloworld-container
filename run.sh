@@ -1,2 +1,2 @@
-sudo docker run -it --rm bb-ubu bash 
+docker run -it --rm bb-ubu bash 
 
