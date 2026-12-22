@@ -14,9 +14,11 @@ RUN apt-get install vim -y
 
 RUN apt-get install python3 -y 
 
+RUN apt-get install gcc -y
+
 RUN cd /root && git clone https://git.openembedded.org/bitbake
 
 RUN cd /root/bitbake && git checkout 2.3.1
 
-RUN cd /root && git clone https://github.com/jonjlake/bitbake-helloworld-code --branch container 
+RUN cd /root && git clone https://github.com/jonjlake/bitbake-helloworld-code --branch helloprog 
  
